@@ -5,6 +5,7 @@ lang: en
 translationKey: deterministic-cvrp-rust-logistics
 publishedAt: 2026-12-02
 tags: [rust, mathematics, operations-research, algorithms, dynamic-programming, cvrp, webassembly]
+cover: "/article-images/cvrp-logistics-watercolor.avif"
 publish: true
 ---
 

@@ -28,7 +28,7 @@ const alternates = counterpart ? {
       <p class="muted"><time datetime={entry.data.publishedAt.toISOString()}>{entry.data.publishedAt.toLocaleDateString(lang === 'pt' ? 'pt-BR' : 'en-US')}</time> · João Henrique Serodio</p>
       <p class="lead">{entry.data.description}</p>
       <ul class="tags" aria-label="Tags">{entry.data.tags.map(tag => <li>{tag}</li>)}</ul>
-      {entry.data.cover && <img class="article-cover" src={entry.data.cover} width="960" height="480" alt={entry.data.title} />}
+      {entry.data.cover && <img class:list={['article-cover', { 'article-cover--cvrp': entry.data.translationKey === 'deterministic-cvrp-rust-logistics' }]} src={entry.data.cover} width={entry.data.translationKey === 'deterministic-cvrp-rust-logistics' ? 1448 : 960} height={entry.data.translationKey === 'deterministic-cvrp-rust-logistics' ? 1086 : 480} alt={entry.data.title} />}
     </header>
     {headings.length > 1 && (
       <nav class="article-toc" aria-label={lang === 'pt' ? 'Sumário' : 'Table of contents'}>
