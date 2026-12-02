@@ -119,7 +119,9 @@ small, .muted { color: var(--muted); }
 .skill-details { margin: .35rem 0 0; color: var(--muted); font-size: .78rem; line-height: 1.4; overflow-wrap: anywhere; }
 .letter-body { max-width: 79ch; }
 .letter-body > p { margin-block: 1.2rem; }
-.article-body { max-width: 84ch; overflow-wrap: anywhere; }
+.article-body { width: 100%; min-width: 0; overflow-wrap: anywhere; }
+/* Article prose shares the full responsive container; keep global paragraph sizing elsewhere. */
+.article-body p { max-width: none; }
 .article-body > :is(h2,h3,h4) { color: var(--accent-soft); scroll-margin-top: 1.5rem; }
 .article-body :not(pre) > code { color: #d1e8fc; background: rgba(67,89,117,.25); border: 1px solid var(--line-soft); border-radius: .18rem; padding: .05rem .24rem; overflow-wrap: anywhere; }
 .article-body pre { max-width: 100%; overflow-x: auto; }
