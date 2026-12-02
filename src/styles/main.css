@@ -136,11 +136,11 @@ small, .muted { color: var(--muted); }
 .article-body .expressive-code { max-width: 100%; font-family: var(--font-body); }
 .article-body .katex-display { overflow-x: auto; overflow-y: hidden; padding-bottom: .25rem; }
 .article-cover { display: block; max-width: 100%; height: auto; border: 1px solid var(--line); border-radius: .65rem; margin-top: 1rem; }
-/* CVRP article heroes: crop only in the article, never in article-card thumbnails. */
-.article-body .article-cover--cvrp { width: 100%; height: clamp(11rem, 38vw, 23rem); object-fit: cover; object-position: 50% 52%; }
+/* CVRP article heroes: show the whole image at article width with proportional height. */
+.article-body .article-cover--cvrp { width: 100%; height: auto; }
 .article-card-cover { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border: 1px solid var(--line-soft); border-radius: .45rem; margin-bottom: .75rem; }
 .article-cover-placeholder { display: grid; place-items: center; aspect-ratio: 16 / 9; background: var(--panel); border: 1px dashed var(--line); color: var(--muted); margin-bottom: .75rem; }
-.article-toc { padding: .75rem 1rem; border: 1px solid var(--line-soft); border-radius: .5rem; background: rgba(16,21,29,.65); }
+.article-toc { margin-top: 2rem; padding: .75rem 1rem; border: 1px solid var(--line-soft); border-radius: .5rem; background: rgba(16,21,29,.65); }
 .article-toc h2 { margin-top: .25rem; }
 .form-field { display: grid; gap: .4rem; margin-bottom: 1rem; }
 textarea, input, select { width: 100%; background: var(--panel); color: var(--text); border: 1px solid var(--line); border-radius: .4rem; padding: .65rem; }
